@@ -1,0 +1,208 @@
+[
+  {
+    "id": "jacob.415195",
+    "name": "Unknown",
+    "grades": {
+      "parsed_grades": [
+        {
+          "course_name": "AP Eng Lang/Comp",
+          "quarter_grade": {
+            "type": "Quarter Grade",
+            "letter_grade": "C",
+            "percentage": 76.78
+          }
+        },
+        {
+          "course_name": "AP U.S. History",
+          "quarter_grade": {
+            "type": "Quarter Grade",
+            "letter_grade": "D",
+            "percentage": 66.04
+          }
+        },
+        {
+          "course_name": "Dual Enrollment - MATH 127",
+          "quarter_grade": {
+            "type": "Quarter Grade",
+            "letter_grade": "A",
+            "percentage": 91.34
+          }
+        },
+        {
+          "course_name": "Japanese III H",
+          "quarter_grade": {
+            "type": "Quarter Grade",
+            "letter_grade": "C",
+            "percentage": 77.59
+          }
+        },
+        {
+          "course_name": "Physics H",
+          "quarter_grade": {
+            "type": "Quarter Grade",
+            "letter_grade": "B",
+            "percentage": 80.82
+          }
+        },
+        {
+          "course_name": "Video Production III",
+          "quarter_grade": {
+            "type": "Quarter Grade",
+            "letter_grade": "A",
+            "percentage": 98.66
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "Caprindebenedetto001",
+    "name": "Caprina Benedetto",
+    "grades": [
+      {
+        "course_name": "Health Sm",
+        "grade": "A+",
+        "percentage": null,
+        "teacher": "Beauchamp, C"
+      },
+      {
+        "course_name": "Drama 1 P",
+        "grade": "A",
+        "percentage": null,
+        "teacher": "Hamilton, M"
+      },
+      {
+        "course_name": "Biology P",
+        "grade": "A-",
+        "percentage": null,
+        "teacher": "Bettencourt, K"
+      },
+      {
+        "course_name": "Health Sm",
+        "grade": "A",
+        "percentage": null,
+        "teacher": "Beauchamp, C"
+      },
+      {
+        "course_name": "Drama 1 P",
+        "grade": "A",
+        "percentage": null,
+        "teacher": "Hamilton, M"
+      },
+      {
+        "course_name": "Biology P",
+        "grade": "B",
+        "percentage": null,
+        "teacher": "Bettencourt, K"
+      },
+      {
+        "course_name": "Health Sm",
+        "grade": "A+",
+        "percentage": null,
+        "teacher": "Beauchamp, C"
+      },
+      {
+        "course_name": "Drama 1 P",
+        "grade": "A",
+        "percentage": null,
+        "teacher": "Hamilton, M"
+      },
+      {
+        "course_name": "Biology P",
+        "grade": "A",
+        "percentage": null,
+        "teacher": "Bettencourt, K"
+      },
+      {
+        "course_name": "Focus College/Career Sm P",
+        "grade": "A",
+        "percentage": null,
+        "teacher": "Dyck, B"
+      },
+      {
+        "course_name": "Drama 1 P",
+        "grade": "A-",
+        "percentage": null,
+        "teacher": "Hamilton, M"
+      },
+      {
+        "course_name": "Biology P",
+        "grade": "A+",
+        "percentage": null,
+        "teacher": "Bettencourt, K"
+      },
+      {
+        "course_name": "Focus College/Career Sm P",
+        "grade": "A-",
+        "percentage": null,
+        "teacher": "Dyck, B"
+      },
+      {
+        "course_name": "Drama 1 P",
+        "grade": "A-",
+        "percentage": null,
+        "teacher": "Hamilton, M"
+      },
+      {
+        "course_name": "Biology P",
+        "grade": "A",
+        "percentage": null,
+        "teacher": "Bettencourt, K"
+      },
+      {
+        "course_name": "Focus College/Career Sm P",
+        "grade": "A",
+        "percentage": null,
+        "teacher": "Dyck, B"
+      },
+      {
+        "course_name": "Drama 1 P",
+        "grade": "A",
+        "percentage": null,
+        "teacher": "Hamilton, M"
+      },
+      {
+        "course_name": "Biology P",
+        "grade": "A+",
+        "percentage": null,
+        "teacher": "Bettencourt, K"
+      }
+    ]
+  },
+  {
+    "id": "c2L7",
+    "name": "Anna Song",
+    "grades": [
+      {
+        "course_name": "LA-R 6",
+        "teacher": "T. Pottorff",
+        "grade": "C-",
+        "percentage": 73.1
+      },
+      {
+        "course_name": "LA-W 6",
+        "teacher": "T. Pottorff",
+        "grade": "C-",
+        "percentage": 70.67
+      },
+      {
+        "course_name": "Math 6",
+        "teacher": "T. Pottorff",
+        "grade": "C-",
+        "percentage": 67.13
+      },
+      {
+        "course_name": "Scie 6",
+        "teacher": "T. Pottorff",
+        "grade": "B",
+        "percentage": 86.29
+      },
+      {
+        "course_name": "SocS 6",
+        "teacher": "T. Pottorff",
+        "grade": "B-",
+        "percentage": 80.0
+      }
+    ]
+  }
+]

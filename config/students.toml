@@ -1,0 +1,21 @@
+[[student]]
+id         = "jacob.415195"
+password   = "Mr.Farts12!"
+portal     = "infinite_campus_student_ccsd"
+
+# [[student]]
+# id         = "tommie.2339212"
+# password   = "MphH!5!72U"
+# portal     = "infinite_campus_student_ccsd"          # will wire this later
+
+[[student]]
+id         = "Caprindebenedetto001"
+password   = "Bazinga88"
+portal     = "clovis_student"
+name       = "Caprina Benedetto"
+
+[[student]]
+id         = "c2L7"
+password   = "cars17"
+portal     = "fresno_student"
+name       = "Anna Song"
